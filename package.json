@@ -1,0 +1,16 @@
+{
+  "name": "tejasree-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website with Node backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "nodejs",
+    "full-stack"
+  ],
+  "author": "Tejasree",
+  "license": "MIT"
+}
